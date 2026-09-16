@@ -6,10 +6,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:coal",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -24,10 +25,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:raw_copper",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -42,10 +44,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:hay_block",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -60,17 +63,19 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.8,
                 "max": 0.95
               }
@@ -80,17 +85,19 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_chestplate",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.5,
                 "max": 0.7
               }
@@ -100,17 +107,19 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_leggings",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
@@ -120,17 +129,19 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_boots",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.8,
                 "max": 0.96
               }
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
@@ -145,10 +156,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -163,10 +175,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:gravel",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -181,10 +194,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:copper_ore",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -199,10 +213,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald_ore",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -217,10 +232,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:coal_ore",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -236,10 +252,11 @@
           "type": "minecraft:item",
           "weight": 10,
           "name": "minecraft:cooked_chicken",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 4
               }
@@ -250,10 +267,11 @@
           "type": "minecraft:item",
           "weight": 10,
           "name": "minecraft:cooked_porkchop",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -264,10 +282,11 @@
           "type": "minecraft:item",
           "weight": 12,
           "name": "minecraft:cooked_mutton",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 4
               }
@@ -278,10 +297,11 @@
           "type": "minecraft:item",
           "weight": 8,
           "name": "minecraft:cooked_beef",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
               }
@@ -297,17 +317,19 @@
           "type": "minecraft:item",
           "weight": 6,
           "name": "minecraft:stone_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.4,
                 "max": 0.7
               }
@@ -318,17 +340,19 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:iron_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.2,
                 "max": 0.5
               }
@@ -339,17 +363,19 @@
           "type": "minecraft:item",
           "weight": 6,
           "name": "minecraft:wooden_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
@@ -360,17 +386,19 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:golden_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }

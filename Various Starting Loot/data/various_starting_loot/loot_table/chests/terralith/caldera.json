@@ -25,26 +25,26 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:fishing_rod",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.6,
                 "max": 0.95
               }
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 11,
                 "max": 20
               },
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.7
-                }
-              ]
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 0.7
+              }
             }
           ]
         }
@@ -52,6 +52,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 4,
         "max": 6
       },
@@ -80,17 +81,19 @@
           "type": "minecraft:item",
           "weight": 6,
           "name": "minecraft:stone_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.4,
                 "max": 0.7
               }
@@ -101,17 +104,19 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:iron_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.2,
                 "max": 0.5
               }
@@ -122,17 +127,19 @@
           "type": "minecraft:item",
           "weight": 6,
           "name": "minecraft:wooden_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
@@ -143,17 +150,19 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:golden_pickaxe",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
@@ -164,6 +173,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 7,
         "max": 10
       },

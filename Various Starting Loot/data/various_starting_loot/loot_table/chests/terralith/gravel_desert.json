@@ -2,6 +2,7 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 3
       },
@@ -14,6 +15,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 4,
         "max": 5
       },
@@ -42,13 +44,14 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:suspicious_stew",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_stew_effect",
+              "type": "minecraft:set_stew_effect",
               "effects": [
                 {
                   "type": "minecraft:weakness",
                   "duration": {
+                    "type": "minecraft:uniform",
                     "min": 3,
                     "max": 15
                   }
@@ -60,13 +63,14 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:suspicious_stew",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_stew_effect",
+              "type": "minecraft:set_stew_effect",
               "effects": [
                 {
                   "type": "minecraft:slowness",
                   "duration": {
+                    "type": "minecraft:uniform",
                     "min": 3,
                     "max": 15
                   }
@@ -79,6 +83,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 4,
         "max": 6
       },
@@ -107,17 +112,19 @@
           "type": "minecraft:item",
           "weight": 6,
           "name": "minecraft:stone_shovel",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.4,
                 "max": 0.7
               }
@@ -128,17 +135,19 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:iron_shovel",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.2,
                 "max": 0.5
               }
@@ -149,17 +158,19 @@
           "type": "minecraft:item",
           "weight": 6,
           "name": "minecraft:wooden_shovel",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
@@ -170,17 +181,19 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:golden_shovel",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.7,
                 "max": 0.9
               }
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 7
               }
@@ -191,6 +204,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 7,
         "max": 10
       },

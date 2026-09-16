@@ -2,6 +2,7 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 4
       },
@@ -14,6 +15,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 2
       },
@@ -26,6 +28,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 7,
         "max": 8
       },
@@ -54,17 +57,18 @@
           "type": "minecraft:item",
           "weight": 1,
           "name": "minecraft:turtle_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "enchantments": [
                 "minecraft:aqua_affinity",
                 "minecraft:respiration"
               ]
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.01,
                 "max": 0.1
               }
@@ -75,16 +79,17 @@
           "type": "minecraft:item",
           "weight": 3,
           "name": "minecraft:iron_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.1,
                 "max": 0.2
               }
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "enchantments": [
                 "minecraft:aqua_affinity",
                 "minecraft:respiration"
@@ -96,17 +101,18 @@
           "type": "minecraft:item",
           "weight": 7,
           "name": "minecraft:golden_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "enchantments": [
                 "minecraft:aqua_affinity",
                 "minecraft:respiration"
               ]
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.2,
                 "max": 0.45
               }
@@ -117,17 +123,18 @@
           "type": "minecraft:item",
           "weight": 10,
           "name": "minecraft:leather_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "enchantments": [
                 "minecraft:respiration",
                 "minecraft:aqua_affinity"
               ]
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.3,
                 "max": 0.6
               }
@@ -138,16 +145,17 @@
           "type": "minecraft:item",
           "weight": 5,
           "name": "minecraft:chainmail_helmet",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.1,
                 "max": 0.4
               }
             },
             {
-              "function": "minecraft:enchant_randomly",
+              "type": "minecraft:enchant_randomly",
               "enchantments": [
                 "minecraft:respiration",
                 "minecraft:aqua_affinity"
@@ -156,15 +164,14 @@
           ]
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 1
-        }
-      ]
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 1
+      }
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 3,
         "max": 6
       },
@@ -216,24 +223,24 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:fishing_rod",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 20,
                 "max": 30
               },
               "treasure": true,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 1
-                }
-              ]
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 1
+              }
             },
             {
-              "function": "minecraft:set_damage",
+              "type": "minecraft:set_damage",
               "damage": {
+                "type": "minecraft:uniform",
                 "min": 0.2,
                 "max": 0.6
               },
