@@ -1,7 +1,7 @@
 {
   "pack": {
-    "min_format": [121.0],
-    "max_format": [121.0],
-    "description": "Changes loot of the bonus chest to make it better."
+    "min_format": [129.0],
+    "max_format": [129.0],
+    "description": "Changes loot of the Bonus Chest to make it better"
   }
 }
