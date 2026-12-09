@@ -16,6 +16,16 @@
         },
         {
           "type": "minecraft:loot_table",
+          "value": "various_starting_loot:chests/minecraft/ice_caves",
+          "condition": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "biomes": "minecraft:ice_caves"
+            }
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
           "value": "various_starting_loot:chests/minecraft/sulfur_caves",
           "condition": {
             "type": "minecraft:location_check",
